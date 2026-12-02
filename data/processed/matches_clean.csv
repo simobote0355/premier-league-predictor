@@ -2019,7 +2019,7 @@ date,home_team,away_team,home_goals,away_goals,result,season,played,source
 2026-11-29,Sunderland,Tottenham Hotspur,0,2,A,26-27,True,api
 2026-11-29,Crystal Palace,Hull City,2,3,A,26-27,True,api
 2026-11-29,Arsenal,Manchester City,2,2,D,26-27,True,api
-2026-12-01,Coventry City,Ipswich Town,,,,26-27,False,api
+2026-12-01,Coventry City,Ipswich Town,2,0,H,26-27,True,api
 2026-12-02,Brentford,Arsenal,,,,26-27,False,api
 2026-12-02,Newcastle United,Manchester United,,,,26-27,False,api
 2026-12-02,Aston Villa,Everton,,,,26-27,False,api

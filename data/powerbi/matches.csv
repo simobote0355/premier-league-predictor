@@ -2019,7 +2019,7 @@ match_id,date,home_team_id,away_team_id,home_goals,away_goals,result,season,play
 2017,2026-11-29,10,16,1.0,1.0,D,26-27,True,test
 2018,2026-11-29,11,3,1.0,2.0,A,26-27,True,test
 2019,2026-11-29,25,26,0.0,2.0,A,26-27,True,test
-2020,2026-12-01,8,13,,,,26-27,False,pending
+2020,2026-12-01,8,13,2.0,0.0,H,26-27,True,test
 2021,2026-12-02,2,10,,,,26-27,False,pending
 2022,2026-12-02,3,5,,,,26-27,False,pending
 2023,2026-12-02,4,1,,,,26-27,False,pending
