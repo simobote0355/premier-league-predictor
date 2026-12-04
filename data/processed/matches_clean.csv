@@ -2028,7 +2028,7 @@ date,home_team,away_team,home_goals,away_goals,result,season,played,source
 2026-12-02,Hull City,Nottingham Forest,1,1,D,26-27,True,api
 2026-12-02,Liverpool,Sunderland,2,1,H,26-27,True,api
 2026-12-02,Manchester City,Leeds United,2,0,H,26-27,True,api
-2026-12-03,Tottenham Hotspur,Fulham,,,,26-27,False,api
+2026-12-03,Tottenham Hotspur,Fulham,1,1,D,26-27,True,api
 2026-12-05,Chelsea,Liverpool,,,,26-27,False,api
 2026-12-05,Manchester United,Coventry City,,,,26-27,False,api
 2026-12-05,Leeds United,Ipswich Town,,,,26-27,False,api
