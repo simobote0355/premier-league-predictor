@@ -1,5 +1,5 @@
 model,split,Log-Loss,Accuracy
 Dummy Prior,val,1.0826,0.4079
-Dummy Prior,test,1.0889,0.4218
+Dummy Prior,test,1.0881,0.4234
 RF Base,val,0.9972,0.5263
-RF Base,test,1.0456,0.4809
+RF Base,test,1.045,0.482
