@@ -2049,11 +2049,11 @@ date,home_team,away_team,home_goals,away_goals,result,season,played,source
 2026-12-13,Coventry City,Aston Villa,0,6,A,26-27,True,api
 2026-12-13,Crystal Palace,Manchester United,2,1,H,26-27,True,api
 2026-12-14,Hull City,Tottenham Hotspur,2,0,H,26-27,True,api
-2026-12-19,Liverpool,Tottenham Hotspur,,,,26-27,False,api
-2026-12-19,Bournemouth,Coventry City,,,,26-27,False,api
-2026-12-19,Manchester City,Hull City,,,,26-27,False,api
-2026-12-19,Brentford,Newcastle United,,,,26-27,False,api
-2026-12-19,Leeds United,Fulham,,,,26-27,False,api
+2026-12-19,Liverpool,Tottenham Hotspur,2,1,H,26-27,True,api
+2026-12-19,Bournemouth,Coventry City,1,1,D,26-27,True,api
+2026-12-19,Manchester City,Hull City,2,1,H,26-27,True,api
+2026-12-19,Brentford,Newcastle United,1,4,A,26-27,True,api
+2026-12-19,Leeds United,Fulham,3,0,H,26-27,True,api
 2026-12-20,Brighton & Hove Albion,Ipswich Town,,,,26-27,False,api
 2026-12-20,Nottingham Forest,Everton,,,,26-27,False,api
 2026-12-20,Sunderland,Crystal Palace,,,,26-27,False,api
