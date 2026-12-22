@@ -2058,7 +2058,7 @@ match_id,date,home_team_id,away_team_id,home_goals,away_goals,result,season,play
 2056,2026-12-20,5,13,4.0,0.0,H,26-27,True,test
 2057,2026-12-20,22,10,2.0,1.0,H,26-27,True,test
 2058,2026-12-20,25,9,2.0,2.0,D,26-27,True,test
-2059,2026-12-21,7,2,,,,26-27,False,pending
+2059,2026-12-21,7,2,0.0,2.0,A,26-27,True,test
 2060,2026-12-26,2,14,,,,26-27,False,pending
 2061,2026-12-26,10,25,,,,26-27,False,pending
 2062,2026-12-26,11,5,,,,26-27,False,pending
