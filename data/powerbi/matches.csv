@@ -2079,7 +2079,7 @@ match_id,date,home_team_id,away_team_id,home_goals,away_goals,result,season,play
 2077,2026-12-30,13,7,0.0,4.0,A,26-27,True,test
 2078,2026-12-30,19,25,2.0,0.0,H,26-27,True,test
 2079,2026-12-30,20,22,2.0,2.0,D,26-27,True,test
-2080,2027-01-01,14,10,,,,26-27,False,pending
+2080,2027-01-01,14,10,3.0,1.0,H,26-27,True,test
 2081,2027-01-02,1,13,,,,26-27,False,pending
 2082,2027-01-02,3,2,,,,26-27,False,pending
 2083,2027-01-02,4,9,,,,26-27,False,pending
